@@ -1,44 +1,67 @@
-# 📈 Real-Time Stock Performance Dashboard
+Real-Time Stock Analysis Dashboard
 
-A fully interactive **Streamlit web app** that visualizes real-time stock performance using data from **Yahoo Finance**.  
-Built with Python, this dashboard helps users explore stock trends, analyze returns, volatility, and view technical indicators such as moving averages and candlestick charts.
+A simple, interactive Streamlit dashboard that analyzes 5 years of NSE stock performance. It includes automated data cleaning, trend analysis, and a Random Forest model that forecasts short-term price movements. The tool also offers clean visualizations to help users understand stock behavior quickly.
 
----
+Key Features
 
-## 🧠 Features
+Automated Data Pipeline: Fetches historical NSE data, cleans it, and prepares it for analysis.
 
-✅ Real-time stock data using Yahoo Finance API  
-✅ Interactive line and candlestick charts (via Plotly)  
-✅ Key performance metrics:
-- Total returns  
-- Daily returns  
-- 20-day volatility  
-✅ Technical indicators (SMA & EMA)  
-✅ Multi-stock comparison  
-✅ CSV export option  
-✅ Clean, responsive Streamlit interface  
+Price Forecasting: Uses a Random Forest model to predict 30-day stock trends.
 
----
+Interactive Charts: OHLC candlesticks, returns, volatility, moving averages, and forecast overlays.
 
-## 🛠️ Tech Stack
+Easy to Use: Simple ticker input and responsive UI with real-time updates.
 
-| Purpose | Tool |
-|----------|------|
-| Web App Framework | Streamlit |
-| Data Source | Yahoo Finance (via `yfinance`) |
-| Data Manipulation | pandas |
-| Visualization | Plotly |
-| IDE | VS Code |
+Tech Stack
 
----
+Python, Streamlit
 
-## How to run
-1. Install dependencies: `pip install -r requirements.txt`
-2. Run: `streamlit run app.py`
+Pandas, NumPy
 
-## ⚙️ Installation & Setup
+Scikit-learn (Random Forest)
 
-### 1️⃣ Clone this repository
-```bash
-git clone https://github.com/yourusername/real-time-stock-dashboard.git
-cd real-time-stock-dashboard
+Plotly, Matplotlib
+
+Project Structure
+app.py
+requirements.txt
+.gitignore
+README.md
+
+How to Run
+
+Clone the Repo
+
+git clone https://github.com/<your-username>/<repo>.git
+cd <repo>
+
+
+Install Dependencies
+
+pip install -r requirements.txt
+
+
+Start the App
+
+streamlit run app.py
+
+
+Open in your browser:
+
+http://localhost:8501
+
+Future Improvements
+
+Deploy online (Streamlit Cloud / HuggingFace)
+
+Add ARIMA/LSTM models
+
+Add portfolio-level analytics
+
+Include global market support
+
+Add sentiment analysis from news/social media
+
+Purpose
+
+This project was built to practice real-world data analysis, time-series modelling, machine learning, and dashboard development. It showcases practical, end-to-end work suitable for data analytics and data science roles.
